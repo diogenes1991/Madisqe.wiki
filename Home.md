@@ -2,7 +2,7 @@ Welcome to the Dipoles wiki!
 
 Zb wiki copy
 
-**Parameters**\\
+**Parameters**\n
 MH=126 GeV\\
 MZ=91.1876 GeV\\
 MW=80.385 GeV\\
