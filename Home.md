@@ -19,7 +19,7 @@ __1-Loop Electroweak Corrections to Zb Production__
 
 **Parameters**
 
-MH=126 GeV
+MH=126 GeV\
 MZ=91.1876 GeV
 MW=80.385 GeV
 cw=MW/MZ
